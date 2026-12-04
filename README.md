@@ -13,17 +13,18 @@ MSc Computer Science student at **Teesside University** (graduating September 20
 | --- | --- | --- |
 | [LifeOS](https://github.com/shyamgunturi/lifeos) · [live](https://lifeos-omega-sable.vercel.app) | AI-powered productivity app: tasks, calendar, finances, goals, documents and a job tracker, with Nova, a voice assistant that confirms before saving. Installable, accessible (WCAG AA contrast) | Next.js, React, TypeScript, Tailwind CSS, Supabase, Gemini API |
 | [Community Connect](https://github.com/shyamgunturi/community-connect) | Location-based community events platform, built by a team of 5 (I led backend integration) | Node.js, Express, SQLite, Render |
-| [House Price Prediction](https://github.com/shyamgunturi/House-Price-Prediction) | Machine learning model that predicts house prices | Python |
-| [Titanic EDA](https://github.com/shyamgunturi/Exploratory-Data-Analysis-EDA-on-Titanic-Dataset) | Exploratory data analysis of the Titanic dataset | Python |
-| [E-commerce web](https://github.com/shyamgunturi/e-commerce-web) | Online shopping website front end | JavaScript, HTML, CSS |
+| [House Price Prediction](https://github.com/shyamgunturi/House-Price-Prediction) | End-to-end ML on 20,640 California census areas: 3 models compared with cross-validation, gradient boosting reaches **R² 0.85** (61% lower error than baseline), served by a validated Flask API, tested in CI | Python, scikit-learn, Flask, pytest |
+| [Titanic Survival](https://github.com/shyamgunturi/Exploratory-Data-Analysis-EDA-on-Titanic-Dataset) | Exploratory analysis with documented findings, feature engineering and model comparison: **82% test accuracy** vs 62% baseline | Python, pandas, scikit-learn, seaborn |
+| [Weather Now](https://github.com/shyamgunturi/weather) | Live weather app with city search suggestions, 24-hour and 7-day forecasts, geolocation and day/night themes. No build step, unit tested | JavaScript, Open-Meteo API, CSS |
 
 ## Tech stack
 
 **Languages:** Python · TypeScript · JavaScript · Java · SQL · HTML/CSS  
 **Frameworks:** React · Next.js · Node.js · Express · Tailwind CSS  
-**Data & AI:** Google Gemini API · machine learning · data analysis  
-**Databases & cloud:** PostgreSQL · Supabase · SQLite · Vercel · Render · Git
+**Data & AI:** scikit-learn · pandas · NumPy · Matplotlib · Google Gemini API  
+**Databases & cloud:** PostgreSQL · Supabase · SQLite · Vercel · Render  
+**Practices:** Git · GitHub Actions CI · automated testing (pytest, node:test) · accessibility (WCAG)
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/gunturi-shyam-659855205)
+[LinkedIn](https://www.linkedin.com/in/gunturi-shyam-659855205) · [Email](mailto:shyam9502772622@gmail.com)
