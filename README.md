@@ -17,6 +17,8 @@ MSc Computer Science student at **Teesside University** (graduating September 20
 | [Titanic: Would you survive?](https://github.com/shyamgunturi/Exploratory-Data-Analysis-EDA-on-Titanic-Dataset) · [live](https://shyamgunturi.github.io/Exploratory-Data-Analysis-EDA-on-Titanic-Dataset/) | Explainable ML app that breaks every prediction down factor by factor, plus a passenger explorer. Exploratory analysis with documented findings, feature engineering and model comparison: **82% test accuracy** vs 62% baseline | Python, pandas, scikit-learn, seaborn |
 | [Weather Now](https://github.com/shyamgunturi/weather) · [live](https://shyamgunturi.github.io/weather/) | Live weather with themes that follow real conditions, a 24-hour chart, air quality (European AQI), daylight tracker and favourite cities. Unit tested | JavaScript, Open-Meteo API, CSS |
 | [VOLT. demo store](https://github.com/shyamgunturi/e-commerce-web) · [live](https://shyamgunturi.github.io/e-commerce-web/) | Laptop shop with search, filters, side-by-side compare, wishlist, cart, promo codes, UK VAT-correct totals and validated checkout | JavaScript, CSS, node:test |
+| [Saffron Run](https://github.com/shyamgunturi/restaurant-webs) · [live](https://shyamgunturi.github.io/restaurant-webs/) | Food delivery front end: live opening hours (even past midnight), dish search, diet filters, one-restaurant basket, tested UK fee rules and a demo order tracker | JavaScript, CSS, node:test |
+| [Calc/One](https://github.com/shyamgunturi/react-calculator) · [live](https://shyamgunturi.github.io/react-calculator/) | Scientific calculator with a hand-written parser (no `eval`), correct precedence, degrees and radians, and a history tape | JavaScript, CSS, node:test |
 
 ## Tech stack
 
