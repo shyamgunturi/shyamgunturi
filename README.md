@@ -1,5 +1,8 @@
 # Hi, I'm Shyam 👋
 
+**Portfolio:** [shyamgunturi.github.io/shyam](https://shyamgunturi.github.io/shyam/) · motion-capture hero, case studies, live GitHub activity and a 30-second recruiter view
+
+
 MSc Computer Science student at **Teesside University** (graduating September 2027), building full-stack and AI-powered products.
 
 - 🔭 **Building:** [LifeOS](https://github.com/shyamgunturi/lifeos), a personal productivity app with Nova, a Google Gemini voice assistant (Next.js, React, TypeScript, Supabase) — **[try it live](https://lifeos-omega-sable.vercel.app)**
